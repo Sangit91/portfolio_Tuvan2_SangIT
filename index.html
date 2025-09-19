@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- MENU ENCABEZADO -->
+    <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="#">SangIT</a>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" onclick="seleccionar()">Bắt Đầu</a></li>
+                    <li><a href="#sobremi" onclick="seleccionar()">Về Tôi</a></li>
+                    <li><a href="#skills" onclick="seleccionar()">Kĩ Năng</a></li>
+                    <li><a href="#curriculum" onclick="seleccionar()">Tiểu Sử</a></li>
+                    <li><a href="#portfolio" onclick="seleccionar()">Pofolio</a></li>
+                    <li><a href="#contacto" onclick="seleccionar()">Liên Hệ</a></li>
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+    </div>
+
+    <!-- SECCION INICIO -->
+    <section id="inicio" class="inicio">
+        <div class="contenido-banner">
+            <div class="contenedor-img">
+                <img src="img/hero6.png" alt="">
+            </div>
+            <h1>Sang Pham</h1>
+            <h2>Software enginer - Experto UI/UX</h2>
+            <div class="redes">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-skype"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-solid fa-rss"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION SOBRE MI -->
+    <section id="sobremi" class="sobremi">
+        <div class="contenido-seccion">
+            <h2>Hello mấy con sâu</h2>
+            <p><span>A đại đã từng nói.</span> Hai điều định nghĩa con người của bạn, sự kiên nhẫn khi bạn chưa có gì và thái độ của bạn khi bạn có tất cả!!</p>
+
+            <div class="fila">
+                <!-- datos personales -->
+                <div class="col">
+                    <h3>Thông Tin Cá Nhân</h3>
+                    <ul>
+                        <li>
+                            <strong>Năm sinh</strong>
+                            01-09-1991
+                        </li>
+                        <li>
+                            <strong>Điện Thoại</strong>
+                            0962026877
+                        </li>
+                        <li>
+                            <strong>Email</strong>
+                            3bloves@gmail.com
+                        </li>
+                        <li>
+                            <strong>Website</strong>
+                            ThienKiemCEO.mayconsau.luonleo
+                        </li>
+                        <li>
+                            <strong>Dirección</strong>
+                            Đại Nghĩa, Đại Lộc, Quảng Nam
+                        </li>
+                        <li>
+                            <strong>Job</strong>
+                            <span>Culi bưng bê kê dọn cho các sếp</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- intereses -->
+                <div class="col">
+                    <h3>Sở thích</h3>
+                    <div class="contenedor-intereses">
+                        <div class="interes">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <span>Game</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-headphones"></i>
+                            <span>Âm Nhạc</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-plane"></i>
+                            <span>Du lịch</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-brands fa-apple"></i>
+                            <span>MAC OS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-person-hiking"></i>
+                            <span>Thể Thao</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-book"></i>
+                            <span>Sách</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-car"></i>
+                            <span>Xe 2 Bánh</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-camera"></i>
+                            <span>Chụp Ảnh</span>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <button>
+                Bấm Phát Có CV Nè <i class="fa-solid fa-download"></i>
+                <span class="overlay"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECCION SKILLS -->
+    <section class="skills" id="skills">
+        <div class="contenido-seccion">
+            <h2>Kĩ Năng</h2>
+            <div class="fila">
+                <!-- Technical Skill -->
+                <div class="col">
+                    <h3>Kĩ Năng Cùi Pắp</h3>
+                    <div class="skill">
+                        <span>Javascript</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>75%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>HTML & CSS</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>89%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Photoshop</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>95%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Wordpress</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>81%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>PHP</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>55%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Professional Skills -->
+                <div class="col">
+                    <h3>Kĩ Năng Cao Cấp</h3>
+                    <div class="skill">
+                        <span>Chửi lộn Nonstop</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>80%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Đánh hội đồng</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>70%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Sáng tạo rồi tối cũng tạo</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>99%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Tận tụy đến kiết lỵ</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>65%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Quản lý dự án</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>94%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION CURRICULUM -->
+    <section id="curriculum" class="curriculum">
+        <div class="contenido-seccion">
+            <h2>Tiểu Sử</h2>
+            <div class="fila">
+                <div class="col izquierda">
+                    <h3>Học Vấn</h3>
+                    <div class="item izq">
+                        <h4>Kĩ Sư Phần Mềm</h4>
+                        <span class="casa">Đại học bách khoa đà nẵng</span>
+                        <span class="fecha">2009 - 2014</span>
+                        <p>Được đào tạo bài bản chuyên sâu về các kĩ năng trốn học không dấu vết, cúp tiết full lý do, dở tài liệu vippro, học cải thiện remix, báo phụ huynh level max</p>
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                    <div class="item izq">
+                        <h4>Front-end Desginer, House Keeper</h4>
+                        <span class="casa">GIBTK</span>
+                        <span class="fecha">2015 - 2017</span>
+                        <p>Học cách dạy mấy con sâu chơi game</p>
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                    <div class="item izq">
+                        <h4>PHP Developer</h4>
+                        <span class="casa">FPT Telecom</span>
+                        <span class="fecha">2017 - 2021</span>
+                        <p>Học bể cái đầu nhưng làm sướng vkl, ngồi máy lạnh, ngắm gái xinh, ăn ở like a boss</p>
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                    <div class="item izq">
+                        <h4>Network Enginer</h4>
+                        <span class="casa">Bv BQN</span>
+                        <span class="fecha">2021 - present</span>
+                        <p>Sửa máy tính dạo, đi dây mạng dạo, Trại dưỡng lão 4.0</p>
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col derecha">
+                    <h3>Kinh Nghiệm Làm Dziệc</h3>
+                    
+                    <div class="item der">
+                        <h4>Front Developer</h4>
+                        <span class="casa">GIBTK</span>
+                        <span class="fecha">2015 - 2017</span>
+                        <p>Giữ trẻ chuyên nghiệp, từ già tới nhỏ, nhỏ khóc già ở nước ngoài khóc theo, nhỏ quậy già ở nước ngoài múc mình, nhỏ học ko ra chữ già ở nước ngoài chửi lun mình, vkl các giáo sư</p>
+                        <div class="conectord">
+                            <div class="circulod"></div>
+                        </div>
+                    </div>
+                    <div class="item der">
+                        <h4>PHP Developer</h4>
+                        <span class="casa">ISC Department</span>
+                        <span class="fecha">2017 - 2021</span>
+                        <p>Sáng đi tối về, lâu lâu ốm ngủ nghỉ, chơi là chính chứ làm việc đéo gì làm cho lắm</p>
+                        <div class="conectord">
+                            <div class="circulod"></div>
+                        </div>
+                    </div>
+                    <div class="item der">
+                        <h4>Network enginer and IT Support</h4>
+                        <span class="casa">BV ĐKKVMNPBQN</span>
+                        <span class="fecha">2021 - present</span>
+                        <p>Culi chui bờ rúc bụi</p>
+                        <div class="conectord">
+                            <div class="circulod"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION PORTFOLIO -->
+    <section id="portfolio" class="portfolio">
+        <div class="contenido-seccion">
+            <h2>PORTFOLIO</h2>
+            <div class="galeria">
+                <div class="proyecto">
+                    <img src="img/p1.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Nhìn cái gì??</h3>
+                        <p>Nhìn đểu??</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p2.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Nhìn cái gì??</h3>
+                        <p>Muốn đánh nhau?</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p3.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Nhìn cái gì??</h3>
+                        <p>Biết bố mày là ai??</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p4.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Nhìn cái gì??</h3>
+                        <p>Ranh con láo??</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p5.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Nhìn cái gì??</h3>
+                        <p>Mài tuổi gì??</p>
+                    </div>
+                </div>
+                <div class="proyecto">
+                    <img src="img/p6.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Nhìn cái gì??</h3>
+                        <p>Đấm xí mệ giờ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="contenido-seccion">
+            <h2>Liên Hệ Phá Nhà</h2>
+            <div class="fila">
+                <!-- Formulario -->
+                <div class="col">
+                    <input type="text" placeholder="Tên gì??">
+                    <input type="text" placeholder="Số mấy??">
+                    <input type="text" placeholder="Nhà ở đâu con sâu??">
+                    <input type="text" placeholder="Muốn làm cái giề??">
+                    <textarea name="" id="" cols="30" rows="10" placeholder="Thông tin cụ thể đi mấy fen"></textarea>
+                    <button>
+                        Chốt <i class="fa-solid fa-paper-plane"></i>
+                        <span class="overlay"></span>
+                    </button>
+                </div>
+                <!-- Mapa -->
+                <div class="col">
+                    <img src="img/contact_bg2.png" alt="">
+                    <div class="info">
+                        <ul>
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Đại Nghĩa, Đại Lộc, Quảng Nam
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-mobile-screen"></i>
+                                Fone: 0962026877 
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                Email: 3bloves@gmail.com
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <a href="#inicio" class="arriba">
+            <i class="fa-solid fa-angles-up"></i>
+        </a>
+        <div class="redes">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-skype"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-solid fa-rss"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- <script src="scrollreveal.min.js"></script> -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+</html>
